@@ -1,0 +1,14 @@
+# Required packages for Mini AI Agent Demo
+
+# OpenAI API client (for GPT models)
+openai>=1.12.0
+
+# Alternative: Anthropic API client (for Claude models)
+anthropic>=0.18.0
+
+# Load environment variables from .env file
+python-dotenv>=1.0.0
+
+# Optional but recommended:
+# For better terminal output
+colorama>=0.4.6
